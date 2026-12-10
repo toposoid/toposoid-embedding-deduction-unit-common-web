@@ -24,7 +24,8 @@ RUN git clone https://github.com/toposoid/toposoid-test-utils.git \
 && sbt playUpdateSecret 1> /dev/null \
 && sbt dist \
 && cd /app/toposoid-embedding-deduction-unit-common-web/target/universal \
-&& unzip -o toposoid-embedding-deduction-unit-common-web-0.7-SNAPSHOT.zip
+&& unzip -o toposoid-embedding-deduction-unit-common-web-0.7-SNAPSHOT.zip \
+&& mkdir -p /tmp/share
 
 COPY ./docker-entrypoint.sh /app/
 ENTRYPOINT ["/app/docker-entrypoint.sh"]
