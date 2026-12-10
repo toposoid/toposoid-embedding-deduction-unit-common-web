@@ -19,6 +19,7 @@ RUN git clone https://github.com/toposoid/toposoid-test-utils.git \
 && git clone https://github.com/toposoid/toposoid-embedding-deduction-unit-common-web.git \
 && cd toposoid-embedding-deduction-unit-common-web \
 && git fetch origin ${TARGET_BRANCH} \
-&& git checkout ${TARGET_BRANCH}
+&& git checkout ${TARGET_BRANCH} \
+&& mkdir -p /tmp/share
 
 

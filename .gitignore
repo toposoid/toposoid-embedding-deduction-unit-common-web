@@ -19,3 +19,4 @@ test/data/images/*
 !test/data/images/.gitkeep
 test/data/tables/*
 !test/data/tables/.gitkeep
+*.pem
