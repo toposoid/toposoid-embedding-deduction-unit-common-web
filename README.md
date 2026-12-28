@@ -449,302 +449,699 @@ TOKEN=$(docker exec -it $(docker ps --format '{{.ID}}\t{{.Image}}' | awk '$2 ~ /
 ```
 ## Output
 ```json
-[
-  {
-    "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
-    "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d",
-    "coveredPropositionEdges": [
-      {
-        "sourceNode": {
-          "terminalSurface": "慣性系でも",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
+{
+  "analyzedSentenceObjects": [
+    {
+      "nodeMap": {
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-2": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "例外": "抽象物"
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "例外",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "れいがい",
+            "normalizedNameYomi": "れいがい",
+            "parentId": 3,
+            "isDenialWord": false,
+            "normalizedName": "例外",
+            "currentId": 2,
+            "morphemes": [
+              "名詞,普通名詞,*,*"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "未格"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-2",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
         },
-        "destinationNode": {
-          "terminalSurface": "成立する。",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "": ""
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "なく",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "なく",
+            "normalizedNameYomi": "ない",
+            "parentId": 6,
+            "isDenialWord": true,
+            "normalizedName": "無い",
+            "currentId": 3,
+            "morphemes": [
+              "形容詞,*,イ形容詞アウオ段,基本連用形"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "連用"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
+        },
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-4": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "": ""
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "どの",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "どの",
+            "normalizedNameYomi": "どの",
+            "parentId": 5,
+            "isDenialWord": false,
+            "normalizedName": "どの",
+            "currentId": 4,
+            "morphemes": [
+              "指示詞,連体詞形態指示詞,*,*"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "連体"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-4",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
+        },
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "": "",
+              "系": "抽象物"
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "慣性系でも",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "かんせいけいでも",
+            "normalizedNameYomi": "かんせいけい",
+            "parentId": 6,
+            "isDenialWord": false,
+            "normalizedName": "慣性",
+            "currentId": 5,
+            "morphemes": [
+              "名詞,普通名詞,*,*"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "AND",
+            "isConditionalConnection": false,
+            "caseType": "デ格"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
+        },
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-0": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "自然": "抽象物",
+              "界": "抽象物"
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "自然界の",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "しぜんかいの",
+            "normalizedNameYomi": "しぜんかい",
+            "parentId": 1,
+            "isDenialWord": false,
+            "normalizedName": "自然",
+            "currentId": 0,
+            "morphemes": [
+              "名詞,普通名詞,*,*"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "ノ格"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-0",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
+        },
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1": {
+          "localContext": {
+            "domains": {
+              "物理": "教育・学習;科学・技術",
+              "": ""
+            },
+            "categories": {
+              "物理": "抽象物",
+              "法則": "抽象物"
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "物理法則は",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "ぶつりほうそくは",
+            "normalizedNameYomi": "ぶつりほうそく",
+            "parentId": 6,
+            "isDenialWord": false,
+            "normalizedName": "物理",
+            "currentId": 1,
+            "morphemes": [
+              "名詞,普通名詞,*,*"
+            ],
+            "isMainSection": false,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "未格"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
+        },
+        "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6": {
+          "localContext": {
+            "domains": {
+              "": ""
+            },
+            "categories": {
+              "成立": "抽象物"
+            },
+            "rangeExpressions": {
+              "": {}
+            },
+            "namedEntities": {},
+            "lang": "ja_JP",
+            "properNouns": {},
+            "knowledgeFeatureReferences": []
+          },
+          "predicateArgumentStructure": {
+            "caseGroupType": 0,
+            "surface": "成立する。",
+            "casePhrase": "",
+            "casePhraseId": "",
+            "modalityType": "-",
+            "dependType": "D",
+            "surfaceYomi": "せいりつする。",
+            "normalizedNameYomi": "せいりつ",
+            "parentId": -1,
+            "isDenialWord": false,
+            "normalizedName": "成立",
+            "currentId": 6,
+            "morphemes": [
+              "名詞,サ変名詞,*,*",
+              "動詞,*,サ変動詞,基本形",
+              "特殊,句点,*,*"
+            ],
+            "isMainSection": true,
+            "nodeType": 1,
+            "parallelType": "-",
+            "isConditionalConnection": false,
+            "caseType": "文末"
+          },
+          "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+          "nodeId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+          "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d"
         }
       },
-      {
-        "sourceNode": {
-          "terminalSurface": "どの",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-4",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
+      "edgeList": [
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "AND",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
+          "logicType": "-",
+          "caseStr": "デ格"
         },
-        "destinationNode": {
-          "terminalSurface": "慣性系でも",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "-",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-4",
+          "logicType": "-",
+          "caseStr": "連体"
+        },
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "-",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
+          "logicType": "-",
+          "caseStr": "連用"
+        },
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "-",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-2",
+          "logicType": "-",
+          "caseStr": "未格"
+        },
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "-",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
+          "logicType": "-",
+          "caseStr": "未格"
+        },
+        {
+          "hasInclusion": false,
+          "dependType": "D",
+          "parallelType": "-",
+          "destinationId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
+          "sourceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-0",
+          "logicType": "-",
+          "caseStr": "ノ格"
         }
+      ],
+      "knowledgeBaseSemiGlobalNode": {
+        "propositionId": "7c7bcc76-e0fb-48d7-b6a9-9a0c622daa90",
+        "localContextForFeature": {
+          "lang": "ja_JP",
+          "knowledgeFeatureReferences": []
+        },
+        "sentenceType": 1,
+        "documentId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d",
+        "sentenceId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d",
+        "sentence": "自然界の物理法則は例外なくどの慣性系でも成立する。"
       },
-      {
-        "sourceNode": {
-          "terminalSurface": "なく",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
+      "deductionResult": {
+        "authenticityType": 1,
+        "coveredPropositionEdges": [
+          {
+            "sourceNode": {
+              "terminalSurface": "慣性系でも",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "成立する。",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          },
+          {
+            "sourceNode": {
+              "terminalSurface": "どの",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-4",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "慣性系でも",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-5",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          },
+          {
+            "sourceNode": {
+              "terminalSurface": "なく",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "成立する。",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          },
+          {
+            "sourceNode": {
+              "terminalSurface": "例外",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-2",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "なく",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          },
+          {
+            "sourceNode": {
+              "terminalSurface": "物理法則は",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "成立する。",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          },
+          {
+            "sourceNode": {
+              "terminalSurface": "自然界の",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-0",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            },
+            "destinationNode": {
+              "terminalSurface": "物理法則は",
+              "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
+              "isConfirmed": true,
+              "terminalUrl": "",
+              "matchedKnowledgeNodes": [
+                {
+                  "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+                  "isNegativeMeaning": false,
+                  "featureInfo": {
+                    "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                    "featureType": 0,
+                    "similarity": 0.9230377
+                  },
+                  "nodeType": 1,
+                  "deductionUnit": "EmbeddingSentenceMatch",
+                  "nodeId": "",
+                  "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+                  "isDenialWord": false,
+                  "caseNameOnEdge": ""
+                }
+              ]
+            }
+          }
+        ],
+        "evidenceKnowledgeList": [
+          {
+            "propositionId": "01a2bb62-38ce-7d49-8c34-ad87974da9e1",
+            "isNegativeMeaning": false,
+            "sentenceId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
+            "deductionUnits": [
+              "EmbeddingSentenceMatch",
+              "EmbeddingSentenceMatch"
+            ],
+            "featureInfoList": [
+              {
+                "featureId": "01a2bb62-38cf-7c7e-90b2-a41926748028",
                 "featureType": 0,
                 "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        },
-        "destinationNode": {
-          "terminalSurface": "成立する。",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        }
-      },
-      {
-        "sourceNode": {
-          "terminalSurface": "例外",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-2",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        },
-        "destinationNode": {
-          "terminalSurface": "なく",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-3",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        }
-      },
-      {
-        "sourceNode": {
-          "terminalSurface": "物理法則は",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        },
-        "destinationNode": {
-          "terminalSurface": "成立する。",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-6",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        }
-      },
-      {
-        "sourceNode": {
-          "terminalSurface": "自然界の",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-0",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        },
-        "destinationNode": {
-          "terminalSurface": "物理法則は",
-          "terminalId": "7e3284f4-f14f-402d-b5f0-cbaa49ed400d-1",
-          "isConfirmed": true,
-          "terminalUrl": "",
-          "matchedKnowledgeNodes": [
-            {
-              "propositionId": "01a2b5b4-7e14-7f4d-86f6-3d2fd4e6c2f0",
-              "isNegativeMeaning": false,
-              "featureInfo": {
-                "featureId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-                "featureType": 0,
-                "similarity": 0.9230377
-              },
-              "nodeType": 1,
-              "deductionUnit": "EmbeddingSentenceMatch",
-              "nodeId": "",
-              "sentenceId": "01a2b5b4-7e15-7dbb-89a7-053d6c21c52d",
-              "isDenialWord": false,
-              "caseNameOnEdge": ""
-            }
-          ]
-        }
+              }
+            ]
+          }
+        ],
+        "deductionPhaseType": 1
       }
-    ]
+    }
+  ],
+  "deductionConfiguration": {
+    "actionModeType": 2,
+    "llmModel": "",
+    "llmModelHyperParameters": {},
+    "maxTargetKnowledgeCount": 10
   }
-]
+}
 ```
 
 ## For details on Input Json
