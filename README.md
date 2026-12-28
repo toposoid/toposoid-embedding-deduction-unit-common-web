@@ -56,10 +56,10 @@ TOKEN=$(docker exec -it $(docker ps --format '{{.ID}}\t{{.Image}}' | awk '$2 ~ /
     ]
 }
 ' http://localhost:9002/registerForManual
-
-
+```
+```
 # Deduction
-TOKEN=$(docker exec -it $(docker ps --format '{{.ID}}\t{{.Image}}' | awk '$2 ~ /toposoid-embedding-deduction-unit-common-web/ {print $1}') bash -c "cd /app/toposoid-embedding-deduction-unit-common-web && ./get_test_token.sh") && curl -X POST -H "Content-Type: application/json" -H 'X_TOPOSOID_TRANSVERSAL_STATE: {"userId":"ossuser", "username":"guest", "roleId":0, "csrfToken":"'$TOKEN'"}' -d '{
+TOKEN=$(docker exec -it $(docker ps --format '{{.ID}}\t{{.Image}}' | awk '$2 ~ /toposoid-embedding-deduction-unit-common-web/ {print $1}') bash -c "cd /app/toposoid-embedding-deduction-unit-common-web && ./get_test_token.sh") && curl -X POST -H "Content-Type: application/json" -H 'X_TOPOSOID_TRANSVERSAL_STATE: {"userId":"ossuser", "username":"guest", "roleId":0, "csrfToken":"'$TOKEN'"}' -d '{"identifier": "ossuser", "key": "EMBEDDING_DEDUCTION_UNIT_ENDPOINTS", "value": "[{\"host\":\"toposoid-deduction-unit-sentence-vector-match-web\",\"port\":\"9103\",\"name\":\"EmbeddingSentenceMatch\"},{\"host\":\"toposoid-deduction-unit-whole-sentence-image-match-web\",\"port\":\"9105\",\"name\":\"EmbeddingWholeSentenceImageMatch\"},{\"host\":\"toposoid-deduction-unit-whole-sentence-table-match-web\",\"port\":\"9106\",\"name\":\"EmbeddingWholeSentenceTableMatch\"}]"}' http://localhost:9015/setData && curl -X POST -H "Content-Type: application/json" -H 'X_TOPOSOID_TRANSVERSAL_STATE: {"userId":"ossuser", "username":"guest", "roleId":0, "csrfToken":"'$TOKEN'"}' -d '{
   "analyzedSentenceObjects": [
     {
       "nodeMap": {
